@@ -57,7 +57,7 @@ export default function InjectionCard({ material, machine, unit, part }: Injecti
   return (
     <Card className="print-card" sx={{ height: '100%' }}>
       <CardContent>
-        <Stack direction="row" justifyContent="space-between" alignItems="flex-start" spacing={1} sx={{ mb: 1 }}>
+        <Stack direction="row" spacing={1} sx={{ mb: 1, justifyContent: 'space-between', alignItems: 'flex-start' }}>
           <Box>
             <Typography variant="overline" color="secondary.main">03 / ЦИКЛ</Typography>
             <Typography variant="h2">Впрыск и пластикация</Typography>

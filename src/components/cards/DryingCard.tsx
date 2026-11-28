@@ -37,7 +37,7 @@ export default function DryingCard({ material }: DryingCardProps) {
   return (
     <Card className="print-card" sx={{ height: '100%' }}>
       <CardContent>
-        <Stack direction="row" justifyContent="space-between" alignItems="center" spacing={1} sx={{ mb: 2 }}>
+        <Stack direction="row" spacing={1} sx={{ mb: 2, justifyContent: 'space-between', alignItems: 'center' }}>
           <Box>
             <Typography variant="overline" color="secondary.main">01 / СЫРЬЁ</Typography>
             <Typography variant="h2">Сушка гранулята</Typography>
@@ -45,7 +45,7 @@ export default function DryingCard({ material }: DryingCardProps) {
           <FormControlLabel
             className="no-print"
             control={<Switch checked={openedMoreThanTwoHours} onChange={(event) => setOpenedMoreThanTwoHours(event.target.checked)} color="warning" />}
-            label={<Typography variant="body2" fontWeight={650}>Тара вскрыта &gt; 2 ч</Typography>}
+            label={<Typography variant="body2" sx={{ fontWeight: 650 }}>Тара вскрыта &gt; 2 ч</Typography>}
             sx={{ mr: 0 }}
           />
         </Stack>

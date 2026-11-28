@@ -6,8 +6,6 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   basePath: '/tpa-setup',
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

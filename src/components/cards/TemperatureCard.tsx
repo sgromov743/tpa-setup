@@ -29,11 +29,11 @@ export default function TemperatureCard({ material, machine }: TemperatureCardPr
   return (
     <Card className="print-card" sx={{ height: '100%' }}>
       <CardContent>
-        <Stack direction="row" justifyContent="space-between" alignItems="flex-start" spacing={1} mb={2}>
+        <Stack direction="row" spacing={1} sx={{ mb: 2, justifyContent: 'space-between', alignItems: 'flex-start' }}>
           <Box>
             <Typography variant="overline" color="secondary.main">02 / ТЕРМОПРОФИЛЬ</Typography>
             <Typography variant="h2">Температуры цилиндра</Typography>
-            <Typography variant="body2" color="text.secondary" mt={0.4}>
+            <Typography variant="body2" color="text.secondary" sx={{ mt: 0.4 }}>
               {machine.controller.name} · {machine.controller.heatingZonesCount} зоны
             </Typography>
           </Box>
@@ -51,7 +51,7 @@ export default function TemperatureCard({ material, machine }: TemperatureCardPr
         </Stack>
         <Box sx={{ position: 'relative', pt: 2, pb: 1 }}>
           <Box sx={{ position: 'absolute', top: 0, left: 16, right: 16, height: 7, bgcolor: '#718493', borderRadius: 5 }} />
-          <Stack direction="row" spacing={0.75} alignItems="stretch">
+          <Stack direction="row" spacing={0.75} sx={{ alignItems: 'stretch' }}>
             {zones.map((zone, index) => {
               const temperature = standby ? standbyTemperature : zone.temperatureC;
               return (
@@ -71,7 +71,7 @@ export default function TemperatureCard({ material, machine }: TemperatureCardPr
                       : `linear-gradient(180deg, ${index >= zones.length - 2 ? '#fff1e7' : '#edf5fb'} 0%, #fff 100%)`,
                   }}
                 >
-                  <Typography variant="caption" color="text.secondary" display="block" noWrap>
+                  <Typography variant="caption" color="text.secondary" noWrap sx={{ display: 'block' }}>
                     {zone.label}
                   </Typography>
                   <Typography sx={{ fontSize: { xs: '1.05rem', sm: '1.3rem' }, fontWeight: 850, fontVariantNumeric: 'tabular-nums', color: standby ? 'warning.dark' : 'primary.dark', mt: 0.4 }}>
@@ -83,7 +83,7 @@ export default function TemperatureCard({ material, machine }: TemperatureCardPr
             })}
           </Stack>
         </Box>
-        <Stack direction="row" justifyContent="space-between" mt={1.5} pt={1} borderTop="1px solid #e1e7ec">
+        <Stack direction="row" sx={{ justifyContent: 'space-between', mt: 1.5, pt: 1, borderTop: '1px solid #e1e7ec' }}>
           <Typography variant="caption" color="text.secondary">
             {machine.controller.zoneNumberingDirection === 'fromHopper' ? 'Нумерация от бункера' : 'Нумерация от сопла'}
           </Typography>

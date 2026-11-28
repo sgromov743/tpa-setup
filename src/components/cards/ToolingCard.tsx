@@ -12,7 +12,7 @@ export default function ToolingCard({ material }: ToolingCardProps) {
     <Card className="print-card" sx={{ height: '100%' }}>
       <CardContent>
         <Typography variant="overline" color="secondary.main">04 / ОСНАСТКА</Typography>
-        <Typography variant="h2" mb={1.5}>Оснастка и сервис</Typography>
+        <Typography variant="h2" sx={{ mb: 1.5 }}>Оснастка и сервис</Typography>
         <Stack spacing={1}>
           {material.tooling.requiresShutOffNozzle && (
             <Alert severity="warning" variant="outlined">Требуется запорное сопло для предотвращения подтекания расплава.</Alert>
@@ -30,7 +30,7 @@ export default function ToolingCard({ material }: ToolingCardProps) {
         <Box sx={{ mt: 1.5, p: 1.5, bgcolor: '#fff4eb', border: '1px solid #f2c7a7', borderRadius: 1.5, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <Box>
             <Typography variant="overline" color="secondary.dark">Усадка материала</Typography>
-            <Typography variant="caption" color="text.secondary" display="block">Учитывать при проектировании и корректировке размеров</Typography>
+            <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>Учитывать при проектировании и корректировке размеров</Typography>
           </Box>
           <Chip
             color="secondary"

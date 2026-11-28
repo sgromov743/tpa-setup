@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 import { Box, Grid, Paper, Stack, Typography } from '@mui/material';
 import { machines as initialMachines } from '../data/machines';
 import { materials as initialMaterials } from '../data/materials';
-import type { InjectionUnit, MachineModel, MaterialProfile, PartParams } from '../types/molding';
+import type { MachineModel, MaterialProfile, PartParams } from '../types/molding';
 import ActionFooter from './ActionFooter';
 import HeaderBar, { type ParkMachine } from './HeaderBar';
 import PartParamsBar from './PartParamsBar';
@@ -62,8 +62,7 @@ export default function Dashboard() {
         <Stack
           direction={{ xs: 'column', sm: 'row' }}
           spacing={1}
-          justifyContent="space-between"
-          sx={{ mb: 1.5, alignItems: { sm: 'center' } }}
+          sx={{ mb: 1.5, justifyContent: 'space-between', alignItems: { sm: 'center' } }}
         >
           <Box>
             <Typography variant="h1">Карта режима переработки</Typography>
