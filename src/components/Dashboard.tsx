@@ -68,7 +68,7 @@ export default function Dashboard() {
         >
           <Box>
             <Typography variant="h1">Карта режима переработки</Typography>
-            <Typography variant="body2" color="text.secondary" mt={0.4}>
+            <Typography variant="body2" color="text.secondary" sx={{ mt: 0.4 }}>
               {machine.manufacturer} {machine.model} · узел {unit.unitCode} · {machine.controller.name}
             </Typography>
           </Box>

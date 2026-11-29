@@ -30,7 +30,7 @@ export default function PartParamsBar({ value, onChange }: PartParamsBarProps) {
         size="small"
         value={value.partWeightG}
         onChange={(event) => update('partWeightG', event.target.value)}
-        inputProps={{ min: 0, step: 0.1 }}
+        slotProps={{ htmlInput: { min: 0, step: 0.1 } }}
         sx={{ width: { sm: 170 } }}
       />
       <TextField
@@ -39,7 +39,7 @@ export default function PartParamsBar({ value, onChange }: PartParamsBarProps) {
         size="small"
         value={value.cavities}
         onChange={(event) => update('cavities', event.target.value)}
-        inputProps={{ min: 1, step: 1 }}
+        slotProps={{ htmlInput: { min: 1, step: 1 } }}
         sx={{ width: { sm: 150 } }}
       />
       <TextField
@@ -48,7 +48,7 @@ export default function PartParamsBar({ value, onChange }: PartParamsBarProps) {
         size="small"
         value={value.runnerWeightG}
         onChange={(event) => update('runnerWeightG', event.target.value)}
-        inputProps={{ min: 0, step: 0.1 }}
+        slotProps={{ htmlInput: { min: 0, step: 0.1 } }}
         sx={{ width: { sm: 160 } }}
       />
     </Stack>

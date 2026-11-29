@@ -59,7 +59,7 @@ export default function ActionFooter({ material, machine, unit, part }: ActionFo
         onClose={() => setSnackbarOpen(false)}
         anchorOrigin={{ vertical: 'bottom', horizontal: 'center' }}
       >
-        <Alert severity={copyError ? 'error' : 'success'} onClose={() => setSnackbarOpen(false)}>
+        <Alert severity={copyError ? 'error' : 'success'} onClose={() => setSnackbarOpen(false)} sx={{ alignItems: 'center' }}>
           {copyError ? 'Не удалось скопировать. Проверьте разрешение буфера обмена.' : 'Сводка режима скопирована.'}
         </Alert>
       </Snackbar>

@@ -20,9 +20,9 @@ interface DryingCardProps {
 function Kpi({ label, value, unit }: { label: string; value: string; unit: string }) {
   return (
     <Box sx={{ p: 1.5, bgcolor: '#f2f5f8', border: '1px solid #d5dee6', borderRadius: 1.5, flex: 1 }}>
-      <Typography variant="overline" color="text.secondary" display="block">{label}</Typography>
+      <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>{label}</Typography>
       <Typography sx={{ fontSize: '1.45rem', lineHeight: 1.2, fontWeight: 800, fontVariantNumeric: 'tabular-nums' }}>
-        {value} <Typography component="span" color="text.secondary" fontWeight={600} fontSize="0.8rem">{unit}</Typography>
+        {value} <Typography component="span" color="text.secondary" sx={{ fontWeight: 600, fontSize: '0.8rem' }}>{unit}</Typography>
       </Typography>
     </Box>
   );
@@ -37,7 +37,7 @@ export default function DryingCard({ material }: DryingCardProps) {
   return (
     <Card className="print-card" sx={{ height: '100%' }}>
       <CardContent>
-        <Stack direction="row" justifyContent="space-between" alignItems="center" spacing={1} mb={2}>
+        <Stack direction="row" justifyContent="space-between" alignItems="center" spacing={1} sx={{ mb: 2 }}>
           <Box>
             <Typography variant="overline" color="secondary.main">01 / СЫРЬЁ</Typography>
             <Typography variant="h2">Сушка гранулята</Typography>
