@@ -45,7 +45,7 @@ export default function ActionFooter({ material, machine, unit, part }: ActionFo
 
   return (
     <>
-      <Stack className="no-print" direction={{ xs: 'column', sm: 'row' }} spacing={1.5} justifyContent="flex-end" sx={{ py: 2 }}>
+      <Stack className="no-print" direction={{ xs: 'column', sm: 'row' }} spacing={1.5} sx={{ py: 2, justifyContent: 'flex-end' }}>
         <Button variant="outlined" size="large" onClick={() => window.print()}>
           Печать карты наладки (PDF)
         </Button>

@@ -62,9 +62,8 @@ export default function Dashboard() {
         <Stack
           direction={{ xs: 'column', sm: 'row' }}
           spacing={1}
-          alignItems={{ sm: 'center' }}
           justifyContent="space-between"
-          sx={{ mb: 1.5 }}
+          sx={{ mb: 1.5, alignItems: { sm: 'center' } }}
         >
           <Box>
             <Typography variant="h1">Карта режима переработки</Typography>

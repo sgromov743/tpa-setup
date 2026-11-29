@@ -18,8 +18,7 @@ export default function PartParamsBar({ value, onChange }: PartParamsBarProps) {
     <Stack
       direction={{ xs: 'column', sm: 'row' }}
       spacing={1.5}
-      alignItems={{ sm: 'center' }}
-      sx={{ px: 2, py: 1.5 }}
+      sx={{ px: 2, py: 1.5, alignItems: { sm: 'center' } }}
     >
       <Typography variant="h3" sx={{ flex: 1, minWidth: 170 }}>
         Параметры отливки

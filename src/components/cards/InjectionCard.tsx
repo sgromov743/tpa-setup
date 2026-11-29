@@ -31,9 +31,9 @@ interface InjectionCardProps {
 function Value({ label, value, unit }: { label: string; value: string; unit: string }) {
   return (
     <Box sx={{ py: 1.1 }}>
-      <Typography variant="caption" color="text.secondary" display="block">{label}</Typography>
+      <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>{label}</Typography>
       <Typography sx={{ fontWeight: 800, fontSize: '1.15rem', fontVariantNumeric: 'tabular-nums' }}>
-        {value} <Typography component="span" fontSize="0.78rem" color="text.secondary" fontWeight={600}>{unit}</Typography>
+        {value} <Typography component="span" sx={{ fontSize: '0.78rem', color: 'text.secondary', fontWeight: 600 }}>{unit}</Typography>
       </Typography>
     </Box>
   );
@@ -57,7 +57,7 @@ export default function InjectionCard({ material, machine, unit, part }: Injecti
   return (
     <Card className="print-card" sx={{ height: '100%' }}>
       <CardContent>
-        <Stack direction="row" justifyContent="space-between" alignItems="flex-start" spacing={1}>
+        <Stack direction="row" justifyContent="space-between" alignItems="flex-start" spacing={1} sx={{ mb: 1 }}>
           <Box>
             <Typography variant="overline" color="secondary.main">03 / ЦИКЛ</Typography>
             <Typography variant="h2">Впрыск и пластикация</Typography>
@@ -126,10 +126,10 @@ export default function InjectionCard({ material, machine, unit, part }: Injecti
               {machine.controller.name.toUpperCase()} · UNIT {unit.unitCode}
             </Typography>
             <Box sx={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 1.5, mt: 1 }}>
-              <Box><Typography variant="caption" color="#8daab8">INJ. PRESSURE</Typography><Typography fontWeight={800}>{pressure.displayValue.toFixed(pressureDigits)} {pressureUnitLabel}</Typography></Box>
-              <Box><Typography variant="caption" color="#8daab8">HOLDING</Typography><Typography fontWeight={800}>{material.process.holdingPressurePct[0]}–{material.process.holdingPressurePct[1]} %</Typography></Box>
-              <Box><Typography variant="caption" color="#8daab8">METERING STROKE</Typography><Typography fontWeight={800}>{shot.dosingStrokeMm.toFixed(1)} mm</Typography></Box>
-              <Box><Typography variant="caption" color="#8daab8">SCREW RPM</Typography><Typography fontWeight={800}>{screwSpeed.rpm.toFixed(0)} rpm</Typography></Box>
+              <Box><Typography variant="caption" sx={{ color: '#8daab8' }}>INJ. PRESSURE</Typography><Typography sx={{ fontWeight: 800 }}>{pressure.displayValue.toFixed(pressureDigits)} {pressureUnitLabel}</Typography></Box>
+              <Box><Typography variant="caption" sx={{ color: '#8daab8' }}>HOLDING</Typography><Typography sx={{ fontWeight: 800 }}>{material.process.holdingPressurePct[0]}–{material.process.holdingPressurePct[1]} %</Typography></Box>
+              <Box><Typography variant="caption" sx={{ color: '#8daab8' }}>METERING STROKE</Typography><Typography sx={{ fontWeight: 800 }}>{shot.dosingStrokeMm.toFixed(1)} mm</Typography></Box>
+              <Box><Typography variant="caption" sx={{ color: '#8daab8' }}>SCREW RPM</Typography><Typography sx={{ fontWeight: 800 }}>{screwSpeed.rpm.toFixed(0)} rpm</Typography></Box>
             </Box>
           </Box>
         )}
